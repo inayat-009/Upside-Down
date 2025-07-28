@@ -1,0 +1,17 @@
+# Ignore Unity generated folders
+Library/
+Logs/
+UserSettings/
+
+# Ignore VS Code settings folder (optional)
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Ignore build folders if you have any
+Build/
+Builds/
+Temp/
+Obj/
